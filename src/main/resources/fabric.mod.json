@@ -1,0 +1,31 @@
+{
+	"schemaVersion": 1,
+	"id": "magnified",
+	"version": "${version}",
+	"name": "Magnified",
+	"description": "This mod introduces highly customizable zoom functionality.",
+	"authors": [
+		"slpumc"
+	],
+	"contact": {},
+	"license": "CC-BY-NC-4.0",
+	"icon": "assets/magnified/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"client": [
+			"me.ljws11.Magnified"
+		]
+	},
+	"mixins": [
+		"magnified.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.3",
+		"minecraft": "~1.21.10",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
